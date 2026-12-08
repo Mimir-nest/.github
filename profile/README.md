@@ -1,134 +1,60 @@
+<!-- Cards are drawn by scripts/render_cards.py. Keep each row of images on one line with no
+     spaces between them: the gaps are baked into the SVGs. -->
 <div align="center">
-
-<br>
-
-<img src="https://mimirnest.vercel.app/logo/logo.png" alt="Mimir Nest" width="130">
-
-<h1>Mimir Nest</h1>
-
-<p>
-<strong>Open-source tools and resources for students.</strong>
-</p>
-
-<p>
-A free platform for studying, placement preparation, learning,<br>
-project building, and career development.
-</p>
-
-<br>
-
-<a href="https://mimirnest.vercel.app/">
-<img src="https://img.shields.io/badge/Website-FF6B00?style=for-the-badge&logo=googlechrome&logoColor=white">
-</a>
-<a href="https://github.com/Mimir-nest/mimir-nest">
-<img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white">
-</a>
-<a href="https://github.com/Mimir-nest/mimir-nest/blob/main/docs/contributing.md">
-<img src="https://img.shields.io/badge/Contribute-FF6B00?style=for-the-badge&logo=github&logoColor=white">
-</a>
-
-<br>
-<br>
-
+<a href="https://mimirnest.com"><img src="https://mimirnest.com/logo/logo.png" width="96" alt="Mimir Nest logo" /></a><br><br>
+<a href="https://mimirnest.com"><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/hero.svg" width="100%" alt="Mimir Nest. Build it. Break it. Debug it. Learn backend engineering by breaking things." /></a><br>
+<a href="https://mimirnest.com"><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/btn-website.svg" width="33.333%" alt="Visit mimirnest.com" /></a><a href="https://github.com/Mimir-nest/mimir-nest/blob/main/docs/contributing.md"><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/btn-contribute.svg" width="33.333%" alt="Contribute" /></a><a href="https://github.com/orgs/Mimir-nest/repositories"><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/btn-repos.svg" width="33.333%" alt="Explore repositories" /></a>
 </div>
 
----
+## Who we are
 
-<h2>About</h2>
+Mimir Nest is an open-source organisation from India. We make free tools where students and developers practise the work behind real software: investigating failures, designing systems and understanding the decisions behind them.
 
-Mimir Nest is an open-source student platform bringing academic tools, placement preparation, learning resources, project discovery, and student opportunities into one place.
-
-It is free to use and built in the open. Developers, designers, writers, and students can contribute to improving the platform and building resources that are useful to other students.
-
-<br>
-
-<table>
-<tr>
-<td width="50%">
-
-<h3>Study</h3>
-
-Academic and productivity tools for everyday learning.
-
-</td>
-<td width="50%">
-
-<h3>Prepare</h3>
-
-Placement preparation, DSA practice, and interview resources.
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-<h3>Build</h3>
-
-Project ideas and technical resources for learning by building.
-
-</td>
-<td>
-
-<h3>Learn</h3>
-
-Curated courses and structured learning pathways.
-
-</td>
-</tr>
-
-<tr>
-<td colspan="2">
-
-<h3>Resources</h3>
-
-Student perks, developer resources, opportunities, and useful collections.
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<h2>Technology</h2>
-
-<p>
-<img src="https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=next.js&logoColor=white">
-<img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=61DAFB">
-<img src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=3178C6">
-<img src="https://img.shields.io/badge/Tailwind-111111?style=flat-square&logo=tailwindcss&logoColor=06B6D4">
-<img src="https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=node.js&logoColor=5FA04E">
-<img src="https://img.shields.io/badge/Express-111111?style=flat-square&logo=express&logoColor=white">
-</p>
-
-<br>
-
-<h2>Contributing</h2>
-
-Mimir Nest is built in the open and welcomes contributions.
-
-You can help by:
-
-- Fixing bugs
-- Improving the interface
-- Building new features
-- Expanding learning resources
-- Improving documentation
-- Suggesting new ideas
-
-New to open source? Start with an issue labelled <code>good first issue</code> or read the <a href="https://github.com/Mimir-nest/mimir-nest/blob/main/docs/contributing.md">Contributing Guide</a>.
-
-<br>
+## What we're building
 
 <div align="center">
+<img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/step-build.svg" width="33.333%" alt="Build (live): design real systems on a canvas" /><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/step-break.svg" width="33.333%" alt="Break (planned): a traffic simulator that floods your design until it fails" /><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/step-debug.svg" width="33.333%" alt="Debug (live): fix planted bugs in unfamiliar services" />
+</div>
 
-<a href="https://github.com/Mimir-nest/mimir-nest/issues">
-<img src="https://img.shields.io/badge/Explore%20Issues-FF6B00?style=for-the-badge">
-</a>
+## Try the Bug Squash Arena
 
+Read an incident ticket, find the planted bug and ship a fix, all in your browser.
+
+<div align="center">
+<a href="https://mimirnest.com/arena"><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/arena.svg" width="100%" alt="Open incidents in the Bug Squash Arena, from SEV-1 to SEV-3" /></a>
+</div>
+
+## More to practise
+
+<div align="center">
+<a href="https://mimirnest.com/system-design/problems"><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/area-design.svg" width="50%" alt="System design: interactive canvas, guide and 500+ questions" /></a><a href="https://mimirnest.com/placement-dsa"><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/area-prep.svg" width="50%" alt="Interview prep: placement DSA and non-technical preparation" /></a><br>
+<a href="https://mimirnest.com/learn"><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/area-paths.svg" width="50%" alt="Learning paths: courses and project ideas" /></a><a href="https://mimirnest.com"><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/area-interview.svg" width="50%" alt="Mimir Interview (planned): a mock interview from your GitHub repository" /></a>
+</div>
+
+## Our repositories
+
+<div align="center">
+<a href="https://github.com/Mimir-nest/mimir-nest"><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/repo-platform.svg" width="50%" alt="mimir-nest: the platform" /></a><a href="https://github.com/Mimir-nest/.github"><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/repo-profile.svg" width="50%" alt=".github: the organisation profile" /></a>
+</div>
+
+## Contribute
+
+Everyone is welcome, whether this is your first pull request or your hundredth.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/way-code.svg" width="25%" alt="Code: fix bugs and build features" /><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/way-content.svg" width="25%" alt="Content: courses, roadmaps and project ideas" /><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/way-docs.svg" width="25%" alt="Docs: make setup and guides clearer" /><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/way-design.svg" width="25%" alt="Design: interface and accessibility" /><br>
+<a href="https://github.com/Mimir-nest/mimir-nest/blob/main/docs/contributing.md"><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/btn-guide.svg" width="33.333%" alt="Read the contributing guide" /></a><a href="https://github.com/Mimir-nest/mimir-nest/issues"><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/btn-issues.svg" width="33.333%" alt="Browse open issues" /></a><a href="https://github.com/Mimir-nest/mimir-nest/issues/new/choose"><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/btn-new-issue.svg" width="33.333%" alt="Suggest an idea or report a bug" /></a>
+</div>
+
+## Contributors
+
+<a href="https://github.com/Mimir-nest/mimir-nest/graphs/contributors"><img src="https://contrib.rocks/image?repo=Mimir-nest/mimir-nest" alt="People who have contributed to Mimir Nest" /></a>
+
+## Stay in touch
+
+<div align="center">
+<a href="https://www.linkedin.com/company/mimir-nest"><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/btn-linkedin.svg" width="33.333%" alt="Mimir Nest on LinkedIn" /></a><a href="https://x.com/MimirNest"><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/btn-x.svg" width="33.333%" alt="Follow Mimir Nest on X" /></a><a href="mailto:mimirnest@gmail.com"><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/btn-email.svg" width="33.333%" alt="Email mimirnest@gmail.com" /></a>
 <br>
-<br>
-
-<sub>Built in the open for students, by contributors.</sub>
+<a href="https://mimirnest.com/blog">Blog</a> &nbsp; <a href="https://mimirnest.com/about">About</a> &nbsp; <a href="https://mimirnest.com/privacy">Privacy</a> &nbsp; <a href="https://mimirnest.com/license">MIT License</a>
 
 </div>
