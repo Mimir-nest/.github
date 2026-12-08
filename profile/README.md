@@ -53,7 +53,7 @@ Everyone is welcome, whether this is your first pull request or your hundredth.
 ## Stay in touch
 
 <div align="center">
-<a href="https://www.linkedin.com/company/mimir-nest"><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/btn-linkedin.svg" width="33.333%" alt="Mimir Nest on LinkedIn" /></a><a href="https://x.com/MimirNest"><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/btn-x.svg" width="33.333%" alt="Follow Mimir Nest on X" /></a><a href="mailto:mimirnest@gmail.com"><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/btn-email.svg" width="33.333%" alt="Email mimirnest@gmail.com" /></a>
+<a href="https://www.linkedin.com/company/mimir-nest"><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/btn-linkedin.svg" width="33.333%" alt="Mimir Nest on LinkedIn" /></a><a href="mailto:mimirnest@gmail.com"><img src="https://raw.githubusercontent.com/Mimir-nest/.github/main/profile/cards/btn-email.svg" width="33.333%" alt="Email mimirnest@gmail.com" /></a>
 <br>
 <a href="https://mimirnest.com/blog">Blog</a> &nbsp; <a href="https://mimirnest.com/about">About</a> &nbsp; <a href="https://mimirnest.com/privacy">Privacy</a> &nbsp; <a href="https://mimirnest.com/license">MIT License</a>
 
